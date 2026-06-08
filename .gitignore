@@ -9,3 +9,5 @@ worktrees/
 dist/
 .DS_Store
 Thumbs.db
+
+.vercel
