@@ -1,0 +1,15 @@
+{
+  "name": "starselah49",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StarSelah49 landing page with reservation API",
+  "scripts": {
+    "test": "node tests/business-location-content.test.js && node tests/video-embed.test.js && node tests/footer-content.test.js && node tests/reservation-form.test.js && node tests/community-content.test.js && node tests/design-style.test.js && node tests/reservations-api.test.js",
+    "dev": "npx vercel dev",
+    "start": "python -m http.server 4173 --bind 127.0.0.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.75.0",
+    "solapi": "^6.0.1"
+  }
+}
