@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg width="96" height="96" xmlns="http://www.w3.org/2000/svg" viewBox="12 12 72 72" role="img" aria-label="View premium icon">
+  <g fill="none" stroke="#015152" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="48" cy="48" r="18" />
+    <path d="M48 16v10" />
+    <path d="M48 70v10" />
+    <path d="M16 48h10" />
+    <path d="M70 48h10" />
+    <path d="M25 25l7 7" />
+    <path d="M64 64l7 7" />
+    <path d="M71 25l-7 7" />
+    <path d="M32 64l-7 7" />
+  </g>
+</svg>
+

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg width="96" height="96" xmlns="http://www.w3.org/2000/svg" viewBox="14 14 72 72" role="img" aria-label="Work premium icon">
+  <g fill="none" stroke="#015152" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 78V20h30v58" />
+    <path d="M58 42h20v36" />
+    <path d="M39 34h8" />
+    <path d="M39 48h8" />
+    <path d="M39 62h8" />
+    <path d="M67 54h4" />
+    <path d="M67 66h4" />
+    <path d="M20 78h64" />
+  </g>
+</svg>
+
